@@ -1,0 +1,10 @@
+{
+  "name": "sameer-travel-staff-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "setup": "node scripts/bootstrap.mjs"
+  },
+  "engines": { "node": ">=22.13" }
+}
